@@ -1,502 +1,71 @@
-<!-- Animated Header with Wave Background -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Gerson%20Migiro&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:081b29,50:112e42,100:00abf0&height=170&section=header&text=Gerson%20Migiro%20Getubo&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Jac%20%26%20Jaseci%20AI%20Builder%20%7C%204th-Year%20Telecom%20Eng.%20at%20JKUAT&descAlignY=60&descSize=15" alt="Gerson Migiro Getubo" />
 </div>
 
-<!-- Dynamic Typing Animation -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00ABF0&center=true&vCenter=true&width=450&lines=Hey+There!+%F0%9F%91%8B+I'm+Gerson;Full-Stack+Developer;Telecom+Engineering+Student;Enterprise+Solutions+Architect;Microservices+Expert;Building+Scalable+Software+%F0%9F%9A%80" alt="Typing SVG" />
+  <a href="https://gersonmigiro.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-gersonmigiro.vercel.app-00ABF0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-</div>
-
-<!-- Animated Divider -->
-<div align="center">
-  <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="95%">
-</div>
-
-<!-- Profile Section with GIF -->
-<table align="center" width="90%">
-<tr>
-<td width="60%">
-
-### 🚀 About Me
-
-```typescript
-interface Developer {
-  name: string;
-  role: string;
-  university: string;
-  location: string;
-}
-
-class GersonMigiro implements Developer {
-  name = "Gerson Migiro Getubo";
-  role = "Full-Stack Developer & Telecom Engineer";
-  university = "JKUAT - Telecom & Info Engineering";
-  location = "Juja, Kenya 🇰🇪";
-
-  techStack = {
-    backend: ["ASP.NET Core", "C#", "Entity Framework", "Node.js"],
-    frontend: ["Angular", "TypeScript", "HTML5", "CSS3"],
-    database: ["SQL Server", "MySQL", "Database Design"],
-    architecture: ["Microservices", "API Gateway", "Distributed Systems"]
-  };
-
-  getMotto(): string {
-    return "Transforming ideas into enterprise solutions ⚡";
-  }
-
-  isAvailableForWork(): boolean { return true; }
-}
-
-const developer = new GersonMigiro();
-```
-
-</td>
-<td width="40%">
-
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Coding Animation"/>
-  
-  <br><br>
-  
-  **🎯 Current Focus**
-  ```yaml
-  🔭 Building: Enterprise CRM
-  🌱 Learning: System Architecture
-  👯 Open to: Collaboration
-  💬 Ask me: ASP.NET, Angular
-  ⚡ Superpower: Telecom + Code
-  ```
-</div>
-
-</td>
-</tr>
-</table>
-
-<!-- GitHub Stats -->
-<div align="center">
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Gerry-Migiro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00ABF0&icon_color=00ABF0&text_color=EDEDED&count_private=true" width="400" alt="GitHub Stats" />
-</div>
-
-<!-- Animated Tech Stack Section -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50px" height="50px">
-  Tech Arsenal
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="50px" height="50px">
-</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-
-**🔧 Backend**
-<br><br>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,python&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity_Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" />
-
-</td>
-<td align="center" width="25%">
-
-**🎨 Frontend**
-<br><br>
-<img src="https://skillicons.dev/icons?i=angular,typescript,html,css,js&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-
-</td>
-<td align="center" width="25%">
-
-**🗄️ Database**
-<br><br>
-<img src="https://skillicons.dev/icons?i=mysql,postgresql&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white" />
-<img src="https://img.shields.io/badge/Database_Design-4479A1?style=flat-square&logo=database&logoColor=white" />
-
-</td>
-<td align="center" width="25%">
-
-**🛠️ Tools**
-<br><br>
-<img src="https://skillicons.dev/icons?i=git,figma,vscode&theme=dark" />
-<br>
-<img src="https://img.shields.io/badge/Telerik-5CE500?style=flat-square&logo=progress&logoColor=white" />
-<img src="https://img.shields.io/badge/Microservices-FF6B6B?style=flat-square&logo=microgenetics&logoColor=white" />
-
-</td>
-</tr>
-</table>
-
-<!-- Animated Skills Icons -->
-<div align="center">
-  <br>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,angular,typescript,nodejs,python,html,css,js,mysql,git,figma,vscode&perline=7&theme=dark" alt="Skills" />
-</div>
-
-<!-- GitHub Analytics Dashboard -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  📊 GitHub Analytics Dashboard 📊
-</h2>
-
-<table align="center">
-<tr>
-<td width="50%">
-  <img src="https://github-readme-stats.vercel.app/api?username=Gerry-Migiro&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00ABF0&icon_color=00ABF0&text_color=EDEDED&count_private=true&include_all_commits=true" width="100%" alt="GitHub Stats" />
-</td>
-<td width="50%">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gerry-Migiro&theme=tokyonight&hide_border=true&background=0D1117&stroke=00ABF0&ring=00ABF0&fire=00ABF0&currStreakLabel=00ABF0" width="100%" alt="GitHub Streak" />
-</td>
-</tr>
-</table>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gerry-Migiro&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00ABF0&text_color=EDEDED&langs_count=8" width="50%" alt="Top Languages" />
-</div>
-
-<!-- Contribution Snake Animation -->
-<!-- <div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
-</div> -->
-
-<!-- Unique Projects Showcase -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35" height="35">
-  Featured Projects
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35" height="35">
-</h2>
-
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🎓 Student Management System
-**Enterprise ASP.NET Core Application**
-
-```csharp
-// Key Features
-- MVC Architecture Pattern
-- Entity Framework Integration  
-- SQL Server Database Design
-- CRUD Operations & Validation
-- Responsive Bootstrap UI
-- Software Engineering Best Practices
-```
-
-**Tech Stack:** `ASP.NET Core` `Entity Framework` `SQL Server` `Bootstrap`
-
-</td>
-<td width="50%">
-
-### 🎫 Enterprise Support CRM
-**Microservices Architecture**
-
-```typescript
-// System Architecture
-- Angular Frontend with TypeScript
-- Microservices Backend Design
-- API Gateway Implementation
-- Distributed Database Systems
-- Real-time Notifications
-- Service Orchestration
-```
-
-**Tech Stack:** `Angular` `TypeScript` `Microservices` `API Gateway`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 📊 Enterprise Reporting System
-**Business Intelligence Solution**
-
-```sql
--- Advanced Features
-- Telerik Report Designer
-- Complex Data Aggregation
-- Dynamic Filtering Systems
-- Performance Optimization
-- Business Intelligence Analytics
-- Large-scale Data Processing
-```
-
-**Tech Stack:** `Telerik Reports` `SQL Server` `Business Intelligence`
-
-</td>
-<td width="50%">
-
-### 🌐 Portfolio Website
-**Modern Web Development**
-
-```javascript
-// Technical Highlights
-- Responsive Design (Mobile-First)
-- Smooth Animations & Transitions
-- Performance Optimization
-- Cross-browser Compatibility
-- Accessibility Compliance
-- Modern CSS Techniques
-```
-
-**Tech Stack:** `HTML5` `CSS3` `JavaScript` `Performance Optimized`
-
-</td>
-</tr>
-</table>
-
-<!-- Education & Experience Timeline -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  🎓 Education & Professional Journey 🎓
-</h2>
-
-<table align="center">
-<tr>
-<td width="50%">
-
-### 🏛️ Academic Excellence
-**Jomo Kenyatta University of Agriculture and Technology (JKUAT)**  
-*BSc. Telecommunication and Information Engineering* | *2023 - Present*
-
-**Core Specializations:**
-- Software Engineering & System Design
-- Database Management Systems  
-- Distributed Computing Applications
-- Network Design & Management
-- Digital System Design
-- Internet Application Programming
-
-**Academic Achievement:** Strong foundation in both theoretical computer science and practical software development
-
-</td>
-<td width="50%">
-
-### 💼 Professional Experience
-
-**🚀 Software Development Attachee**  
-*Industrial Attachment Program* | *May - July 2025*
-- Developed enterprise applications using ASP.NET Core
-- Implemented database design with Entity Framework
-- Built reporting solutions with Telerik Reports
-- Applied software engineering best practices
-
-**💻 Freelance Full-Stack Developer**  
-*Self-Employed* | *2024 - Present*
-- Specializing in enterprise solutions & microservices
-- Angular applications with modern frameworks
-- Distributed computing and system architecture
-- Real-time communication systems
-
-</td>
-</tr>
-</table>
-
-<!-- Achievements & Certifications -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  🏆 Achievements & Expertise 🏆
-</h2>
-
-<table align="center">
-<tr>
-<td align="center" width="33%">
-
-**🎯 Technical Expertise**
-<br><br>
-<img src="https://img.shields.io/badge/Enterprise_Development-Expert-00ABF0?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/Microservices_Architecture-Advanced-00ABF0?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/Database_Design-Expert-00ABF0?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/System_Architecture-Advanced-00ABF0?style=for-the-badge" />
-
-</td>
-<td align="center" width="33%">
-
-**🚀 Development Focus**
-<br><br>
-<img src="https://img.shields.io/badge/Full_Stack_Development-Expert-FF6B6B?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/Enterprise_Solutions-Advanced-FF6B6B?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/Distributed_Systems-Intermediate-FF6B6B?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/API_Development-Expert-FF6B6B?style=for-the-badge" />
-
-</td>
-<td align="center" width="33%">
-
-**🎓 Academic Excellence**
-<br><br>
-<img src="https://img.shields.io/badge/Software_Engineering-A_Grade-4CAF50?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/Database_Systems-A_Grade-4CAF50?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/Network_Design-A_Grade-4CAF50?style=for-the-badge" />
-<br>
-<img src="https://img.shields.io/badge/System_Design-A_Grade-4CAF50?style=for-the-badge" />
-
-</td>
-</tr>
-</table>
-
-<!-- Activity Graph & Trophies -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  📈 Development Activity & Achievements 📈
-</h2>
-
-<!-- GitHub Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gerry-Migiro&theme=tokyo-night&bg_color=0D1117&color=00ABF0&line=00ABF0&point=EDEDED&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
-</div>
-
-<br>
-
-<!-- GitHub Trophies -->
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Gerry-Migiro&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub Trophies" />
-</div>
-
-<!-- Connect & Collaborate Section -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<h2 align="center">
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> 
-  Let's Connect & Collaborate! 
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
-</h2>
-
-<table align="center">
-<tr>
-<td align="center">
-
-### 🌐 Professional Networks
-<div align="center">
-  <a href="https://www.linkedin.com/in/gerry-migiro-a2b93b279/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0077B5" alt="LinkedIn" />
-  </a>
-  <br><br>
-  <a href="https://github.com/Gerry-Migiro">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717" alt="GitHub" />
-  </a>
-  <br><br>
-  <a href="https://gersonmigiro.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-00ABF0?style=for-the-badge&logo=google-chrome&logoColor=white&labelColor=00ABF0" alt="Portfolio" />
-  </a>
-</div>
-
-</td>
-<td align="center">
-
-### 💬 Direct Communication
-<div align="center">
   <a href="mailto:gersonmigiro@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-gersonmigiro%40gmail.com-112E42?style=for-the-badge&logo=gmail&logoColor=00ABF0" alt="Email" />
   </a>
-  <br><br>
   <a href="https://wa.me/254716493120?text=Hi%20Gerson,%20I%20found%20your%20GitHub%20and%20would%20like%20to%20connect!">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25D366" alt="WhatsApp" />
+    <img src="https://img.shields.io/badge/WhatsApp-Connect-112E42?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
   </a>
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Gerry-Migiro&color=00ABF0&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 </div>
 
-</td>
-</tr>
-</table>
+<br />
+
+### About Me
+
+I am a fourth-year **B.Sc. Telecommunication and Information Engineering** student at **JKUAT** (Juja, Kenya) and a graduate of the **Open University of Kenya (OUK) & BCS Technology** intensive program in **Building Generative AI Applications (Jac / Jaseci)**.
+
+- **Production Full-Stack Work:** Contributed **200+ commits** to [Livio](https://livio.co.ke) (Angular, TypeScript, NestJS, Prisma, MySQL) and targeted reporting, bug fixes, Docker setup, and QA testing to **Ecowash Express** (PHP, MySQL) at **Pronic Labs**.
+- **AI & Graph Engineering:** Built [Replaniva](https://replaniva.vercel.app/) (~83% Jac) and [Smart Career Path Navigator](https://github.com/Gerry-Migiro/Hackathon_SCPN) using Jaseci Object-Spatial Programming (OSP), walkers, ByLLM, and deterministic schedule validation.
+- **Engineering Values:** Clear access control, testable business logic, honest system boundaries, and software that degrades gracefully when external APIs or schedules fail.
+
+---
+
+### Selected Projects
+
+| Project | Highlights | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Replaniva: Adaptive Personal Planning Secretary** | AI-assisted schedule-recovery planner (~83% Jac) modeling user-owned tasks, fixed commitments, goals, and prerequisites in a Jaseci graph traversed by risk and dependency walkers. Uses *"AI proposes, deterministic Jac validates, user approves"* with full fallback across Web, interactive mobile preview, and CLI. | `Jac (Jaseci)` `ByLLM` `React` `React Native Web` `PostgreSQL (Neon)` `Vercel` | [Live App](https://replaniva.vercel.app/) · [Repo](https://github.com/Gerry-Migiro/Replaniva) · [Demo](https://youtu.be/0KcTfdmqosw) |
+| **Livio (Pronic Labs)** | 200+ commits to a live multi-tenant property management platform. Hardened session revocation, tenant document access, and role/property RBAC; implemented tested rent payment allocation, lease workflows, PDF receipts, CSV exports, query optimizations, cPanel SSL/TLS support, and verified nightly DB backup restores. | `Angular` `TypeScript` `NestJS` `Prisma` `MySQL` `Vitest / Jest` | [Live Platform](https://livio.co.ke) · *Private Repo* |
+| **Smart Career Path Navigator** | OUK / BCS AI Hackathon prototype linking users, skills, target roles, courses, and job listings in a Jaseci OSP graph to surface skill gaps and coordinate three ByLLM agents with the live Jobicy Jobs API. | `Jac (Jaseci)` `OSP` `Multi-Agent ByLLM` `Jac Client` `Jobicy API` | [Repo](https://github.com/Gerry-Migiro/Hackathon_SCPN) · [Demo](https://youtu.be/Ls6ysz0rUSU) |
+| **Ecowash Express (Pronic Labs)** | Targeted contributions and QA testing on Pronic Labs' live car-wash operations platform: filtered and exportable reports, admin and dashboard bug fixes, and local Docker dev database setup. | `PHP` `MySQL` `Docker` `QA Testing` | *Private Repo* |
+| **EduCore Suite & Reporting (Optimum)** | 9-week industrial attachment delivering an ASP.NET Core MVC Student Management System, normalized SQL Server schemas, and Telerik / Crystal Reports dashboards for inventory and supplier payments. | `ASP.NET Core MVC` `C#` `Entity Framework` `SQL Server` `Telerik Reports` | *Attachment Project* |
+
+---
+
+### Technical Skills
+
+Grouped honestly by day-to-day core stack versus tools and languages where I have targeted working familiarity.
+
+| Area | Technologies |
+| :--- | :--- |
+| **Core Languages & Web** | TypeScript, JavaScript, HTML5, CSS3, Jac (Jaseci), SQL |
+| **Frameworks** | Angular, NestJS, React, Node.js, ASP.NET Core MVC (C#, Entity Framework) |
+| **Databases & ORMs** | MySQL, PostgreSQL (Neon), Microsoft SQL Server, Prisma ORM |
+| **AI & Graph Engineering** | Jaseci Object-Spatial Programming (OSP), Walkers, ByLLM, Google Gemini API, Rule-Validated AI Workflows |
+| **Working Familiarity & Tools** | Python, PHP, React Native Web, Docker, Vitest, Jest, Git / GitHub PR Workflows, Vercel, cPanel, Telerik & Crystal Reports |
 
 <div align="center">
-  <br>
-  
-  **🤝 Open to Collaboration On:**
-  
-  `Enterprise Software Development` • `Microservices Architecture` • `Full-Stack Projects` • `System Design` • `Database Solutions` • `Telecom Integration`
-  
-  <br><br>
-  
-  **📧 Business Inquiries:** [gersonmigiro@gmail.com](mailto:gersonmigiro@gmail.com)  
-  **🌍 Location:** Juja, Kenya 🇰🇪  
-  **⏰ Timezone:** EAT (UTC+3)
-  
-</div>
-
-<!-- Inspirational Quote & Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0,2,2,5,30&height=3&section=header" alt="Divider" />
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1500&color=00ABF0&center=true&vCenter=true&width=600&lines=Bridging+Telecom+%26+Software+Engineering;Building+Enterprise+Solutions;Code+with+Purpose%2C+Engineer+with+Passion;Transforming+Ideas+into+Reality" alt="Quote Typing" />
-</div>
-
-<br>
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100"/>
-        <br>
-        <sub><b>Always Learning</b></sub>
-      </td>
-      <td align="center">
-        <img src="https://media.giphy.com/media/VTtANKl0beDFQRLDTh/giphy.gif" width="100"/>
-        <br>
-        <sub><b>Building Solutions</b></sub>
-      </td>
-      <td align="center">
-        <img src="https://media.giphy.com/media/fwbZnTftCXVocKzfxR/giphy.gif" width="100"/>
-        <br>
-        <sub><b>Scaling Systems</b></sub>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br>
-
-<!-- Animated Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&text=Thanks%20for%20Visiting!&fontSize=24&fontColor=ffffff&animation=fadeIn&fontAlignY=70" alt="Footer Wave" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=ts,js,angular,nestjs,react,nodejs,cs,dotnet,mysql,postgres,prisma,py,php,docker,git,vercel&perline=8&theme=dark" alt="Tech Stack Icons" />
 </div>
 
 ---
 
+### Experience & Education
+
+- **Software Engineering Contributor, Pronic Labs** *(May 2026 - Sep 2026, Remote / Nairobi)*: Production full-stack work on Livio (`livio.co.ke`) and targeted reporting/QA contributions on Ecowash Express.
+- **Software Development Attachee, Optimum Computer Systems Ltd** *(May 2025 - Jul 2025, Nairobi)*: Full-stack ASP.NET Core MVC module (`EduCore Suite`), SQL Server schemas, and Telerik / Crystal Reports.
+- **B.Sc. Telecommunication and Information Engineering, JKUAT** *(Sep 2023 - Present, 4th Year)*: Software Engineering, DBMS, Distributed Computing, Computer Networks, Operating Systems, Digital Systems, Microprocessors.
+- **Certificate in Building Generative AI Applications, OUK & BCS Technology** *(2025 - 2026)*: 3-month intensive Jac / Jaseci program.
+
+---
+
 <div align="center">
-  <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="20" height="20">
-  <i><b>"Code is like humor. When you have to explain it, it's bad." - Cory House</b></i>
-  <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="20" height="20">
-  <br><br>
-  <sub>⭐ Star this repository if you found it interesting! ⭐</sub>
+  <b>Juja, Kenya (EAT / UTC+3)</b> · <a href="https://gersonmigiro.vercel.app/">gersonmigiro.vercel.app</a> · <a href="mailto:gersonmigiro@gmail.com">gersonmigiro@gmail.com</a>
 </div>
